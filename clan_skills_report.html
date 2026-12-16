@@ -11,7 +11,7 @@
   .meta{color:#c8b38a;font-size:12px;margin-bottom:12px}
   .meta b{color:#f5d78e}
   .bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;align-items:center}
-  select{background:#2e2014;color:#f2e3c6;border:1px solid #4a3520;border-radius:8px;padding:8px 10px;font-size:14px;flex:1;min-width:200px}
+  select{background:#2e2014;color:#f2e3c6;border:1px solid #4a3520;border-radius:8px;padding:8px 10px;font-size:14px;flex:1;min-width:220px}
   label.chk{display:flex;align-items:center;gap:6px;color:#c8b38a;font-size:12px;cursor:pointer}
   .wrap{overflow-x:auto;border-radius:10px}
   table{width:100%;border-collapse:collapse;min-width:560px;background:#1b140e}
@@ -44,23 +44,20 @@
     </label>
   </div>
   <div class="wrap" id="tbl"></div>
-  <div class="foot">HamsterKing • недели с Пн 18:00 • Очки Навыков + Очки Навыков Клана</div>
+  <div class="foot">HamsterKing • с 14.12 18:00 • недели с Пн 18:00 • месяцы календарные</div>
 <script>
-const DATA = {"generatedAt":"16.12 18:57","coverStr":"08.12 – 16.12 (9 дн.)","covDays":9,"totM30":3682,"totAll":3682,"totCur":2706,"norm":60,"curW":"2026-12-14","hasRoster":true,"leftCount":0,"rosterCount":35,"weeks":[{"key":"2026-12-14","label":"14.12 18:00–21.12 18:00","short":"14.12–21.12"},{"key":"2026-12-07","label":"07.12 18:00–14.12 18:00","short":"07.12–14.12"}],"showWeeks":["2026-12-14","2026-12-07"],"slackers":[{"user":"xJoLiNx","cur":0},{"user":"DmiSanTri","cur":30},{"user":"Дейенерис","cur":30},{"user":"Миссандея","cur":30},{"user":"太空","cur":45},{"user":"ЦАРЬ","cur":47},{"user":"Dragon Jah","cur":51},{"user":"Глеб","cur":55},{"user":"Mikhail III","cur":57}],"rows":[{"user":"Mr.Dobrota","m30":261,"cur":130,"total":261,"weeks":{"2026-12-07":131,"2026-12-14":130},"left":false},{"user":"AlexFil","m30":220,"cur":145,"total":220,"weeks":{"2026-12-14":145,"2026-12-07":75},"left":false},{"user":"CLEON I","m30":220,"cur":140,"total":220,"weeks":{"2026-12-14":140,"2026-12-07":80},"left":false},{"user":"𝔽_𝔼_𝕃_𝕀_𝕏","m30":220,"cur":145,"total":220,"weeks":{"2026-12-14":145,"2026-12-07":75},"left":false},{"user":"𝕃𝕆ℝ𝔻_𝕆𝔽𝔽","m30":188,"cur":183,"total":188,"weeks":{"2026-12-14":183,"2026-12-07":5},"left":false},{"user":"SENYA","m30":180,"cur":145,"total":180,"weeks":{"2026-12-14":145,"2026-12-07":35},"left":false},{"user":"𝕄𝕣.𝔹𝕌ℝ𝕁𝕌𝕐","m30":177,"cur":123,"total":177,"weeks":{"2026-12-14":123,"2026-12-07":54},"left":false},{"user":"ℝ𝕒𝕫𝕖","m30":164,"cur":62,"total":164,"weeks":{"2026-12-14":62,"2026-12-07":102},"left":false},{"user":"𝕄𝔸𝕏_𝕎𝕆𝕃𝔽","m30":130,"cur":120,"total":130,"weeks":{"2026-12-14":120,"2026-12-07":10},"left":false},{"user":"Князь А.Невский","m30":122,"cur":60,"total":122,"weeks":{"2026-12-14":60,"2026-12-07":62},"left":false},{"user":"Gera","m30":120,"cur":60,"total":120,"weeks":{"2026-12-14":60,"2026-12-07":60},"left":false},{"user":"TVK","m30":120,"cur":60,"total":120,"weeks":{"2026-12-14":60,"2026-12-07":60},"left":false},{"user":"𝕃_𝕀_𝕆_ℕ","m30":115,"cur":105,"total":115,"weeks":{"2026-12-14":105,"2026-12-07":10},"left":false},{"user":"𝕍𝕃𝔸𝔻𝕐𝕂𝔸","m30":104,"cur":68,"total":104,"weeks":{"2026-12-14":68,"2026-12-07":36},"left":false},{"user":"MonStaR","m30":90,"cur":90,"total":90,"weeks":{"2026-12-14":90},"left":false},{"user":"Pedro_Cake","m30":90,"cur":75,"total":90,"weeks":{"2026-12-14":75,"2026-12-07":15},"left":false},{"user":"umax","m30":85,"cur":85,"total":85,"weeks":{"2026-12-14":85},"left":false},{"user":"Viktori","m30":85,"cur":85,"total":85,"weeks":{"2026-12-14":85},"left":false},{"user":"cheh_chelios","m30":83,"cur":60,"total":83,"weeks":{"2026-12-14":60,"2026-12-07":23},"left":false},{"user":"Dragon Jah","m30":81,"cur":51,"total":81,"weeks":{"2026-12-14":51,"2026-12-07":30},"left":false},{"user":"ПЁТР l","m30":80,"cur":60,"total":80,"weeks":{"2026-12-14":60,"2026-12-07":20},"left":false},{"user":"Arkan1983","m30":74,"cur":60,"total":74,"weeks":{"2026-12-14":60,"2026-12-07":14},"left":false},{"user":"Глеб","m30":70,"cur":55,"total":70,"weeks":{"2026-12-14":55,"2026-12-07":15},"left":false},{"user":"Mikhail III","m30":64,"cur":57,"total":64,"weeks":{"2026-12-14":57,"2026-12-07":7},"left":false},{"user":"Принц","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60},"left":false},{"user":"DmiSanTri","m30":60,"cur":30,"total":60,"weeks":{"2026-12-14":30,"2026-12-07":30},"left":false},{"user":"drgrom","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60},"left":false},{"user":"Khou","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60},"left":false},{"user":"MirLokGin","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60},"left":false},{"user":"冎丩从丹尸丩⻓","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60},"left":false},{"user":"太空","m30":60,"cur":45,"total":60,"weeks":{"2026-12-14":45,"2026-12-07":15},"left":false},{"user":"ЦАРЬ","m30":49,"cur":47,"total":49,"weeks":{"2026-12-14":47,"2026-12-07":2},"left":false},{"user":"Дейенерис","m30":35,"cur":30,"total":35,"weeks":{"2026-12-14":30,"2026-12-07":5},"left":false},{"user":"Миссандея","m30":35,"cur":30,"total":35,"weeks":{"2026-12-14":30,"2026-12-07":5},"left":false},{"user":"xJoLiNx","m30":0,"cur":0,"total":0,"weeks":{},"left":false}]};
+const DATA = {"generatedAt":"16.12 19:14","coverStr":"с 14.12 18:00 (3 дн.)","covDays":3,"totM30":2724,"totAll":2724,"totCur":2724,"totCurM":2724,"curMLabel":"Декабрь 2026","norm":30,"curW":"2026-12-14","hasRoster":true,"leftCount":0,"rosterCount":35,"weeks":[{"key":"2026-12-14","label":"14.12 18:00–21.12 18:00","short":"14.12–21.12"},{"key":"2026-12-07","label":"07.12 18:00–14.12 18:00","short":"07.12–14.12"}],"months":[{"key":"2026-12","label":"Декабрь 2026","short":"Дек 2026"}],"showWeeks":["2026-12-14","2026-12-07"],"slackers":[{"user":"xJoLiNx","cur":0}],"rows":[{"user":"𝕃𝕆ℝ𝔻_𝕆𝔽𝔽","m30":193,"cur":193,"curM":193,"total":193,"weeks":{"2026-12-14":193},"months":{"2026-12":193},"left":false},{"user":"AlexFil","m30":145,"cur":145,"curM":145,"total":145,"weeks":{"2026-12-14":145},"months":{"2026-12":145},"left":false},{"user":"𝔽_𝔼_𝕃_𝕀_𝕏","m30":145,"cur":145,"curM":145,"total":145,"weeks":{"2026-12-14":145},"months":{"2026-12":145},"left":false},{"user":"SENYA","m30":145,"cur":145,"curM":145,"total":145,"weeks":{"2026-12-14":145},"months":{"2026-12":145},"left":false},{"user":"CLEON I","m30":140,"cur":140,"curM":140,"total":140,"weeks":{"2026-12-14":140},"months":{"2026-12":140},"left":false},{"user":"Mr.Dobrota","m30":130,"cur":130,"curM":130,"total":130,"weeks":{"2026-12-14":130},"months":{"2026-12":130},"left":false},{"user":"𝕄𝕣.𝔹𝕌ℝ𝕁𝕌𝕐","m30":128,"cur":128,"curM":128,"total":128,"weeks":{"2026-12-14":128},"months":{"2026-12":128},"left":false},{"user":"𝕄𝔸𝕏_𝕎𝕆𝕃𝔽","m30":120,"cur":120,"curM":120,"total":120,"weeks":{"2026-12-14":120},"months":{"2026-12":120},"left":false},{"user":"𝕃_𝕀_𝕆_ℕ","m30":105,"cur":105,"curM":105,"total":105,"weeks":{"2026-12-14":105},"months":{"2026-12":105},"left":false},{"user":"MonStaR","m30":90,"cur":90,"curM":90,"total":90,"weeks":{"2026-12-14":90},"months":{"2026-12":90},"left":false},{"user":"umax","m30":85,"cur":85,"curM":85,"total":85,"weeks":{"2026-12-14":85},"months":{"2026-12":85},"left":false},{"user":"Viktori","m30":85,"cur":85,"curM":85,"total":85,"weeks":{"2026-12-14":85},"months":{"2026-12":85},"left":false},{"user":"Pedro_Cake","m30":75,"cur":75,"curM":75,"total":75,"weeks":{"2026-12-14":75},"months":{"2026-12":75},"left":false},{"user":"𝕍𝕃𝔸𝔻𝕐𝕂𝔸","m30":68,"cur":68,"curM":68,"total":68,"weeks":{"2026-12-14":68},"months":{"2026-12":68},"left":false},{"user":"ℝ𝕒𝕫𝕖","m30":62,"cur":62,"curM":62,"total":62,"weeks":{"2026-12-14":62},"months":{"2026-12":62},"left":false},{"user":"Князь А.Невский","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"ПЁТР l","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"Принц","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"Arkan1983","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"cheh_chelios","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"drgrom","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"Gera","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"Khou","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"Mikhail III","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"MirLokGin","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"TVK","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"冎丩从丹尸丩⻓","m30":60,"cur":60,"curM":60,"total":60,"weeks":{"2026-12-14":60},"months":{"2026-12":60},"left":false},{"user":"Глеб","m30":55,"cur":55,"curM":55,"total":55,"weeks":{"2026-12-14":55},"months":{"2026-12":55},"left":false},{"user":"Dragon Jah","m30":51,"cur":51,"curM":51,"total":51,"weeks":{"2026-12-14":51},"months":{"2026-12":51},"left":false},{"user":"ЦАРЬ","m30":47,"cur":47,"curM":47,"total":47,"weeks":{"2026-12-14":47},"months":{"2026-12":47},"left":false},{"user":"太空","m30":45,"cur":45,"curM":45,"total":45,"weeks":{"2026-12-14":45},"months":{"2026-12":45},"left":false},{"user":"Дейенерис","m30":30,"cur":30,"curM":30,"total":30,"weeks":{"2026-12-14":30},"months":{"2026-12":30},"left":false},{"user":"Миссандея","m30":30,"cur":30,"curM":30,"total":30,"weeks":{"2026-12-14":30},"months":{"2026-12":30},"left":false},{"user":"DmiSanTri","m30":30,"cur":30,"curM":30,"total":30,"weeks":{"2026-12-14":30},"months":{"2026-12":30},"left":false},{"user":"xJoLiNx","m30":0,"cur":0,"curM":0,"total":0,"weeks":{},"months":{},"left":false}]};
 const $ = id => document.getElementById(id);
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 
 $('meta').innerHTML =
-  'Покрытие: <b>' + esc(DATA.coverStr) + '</b> &nbsp;|&nbsp; ' +
-  'Месяц (30 дн): <b>' + DATA.totM30 + '</b> &nbsp;|&nbsp; ' +
+  'Период: <b>' + esc(DATA.coverStr) + '</b> &nbsp;|&nbsp; ' +
+  '30 дн: <b>' + DATA.totM30 + '</b> &nbsp;|&nbsp; ' +
   'Всего: <b>' + DATA.totAll + '</b><br>' +
   'Тек. неделя: <b>' + DATA.totCur + '</b> (норма <b>' + DATA.norm + '</b>) &nbsp;|&nbsp; ' +
-  'Состав: <b>' + (DATA.rosterCount || '—') + '</b> &nbsp;|&nbsp; ' +
+  'Тек. месяц (' + esc(DATA.curMLabel) + '): <b>' + DATA.totCurM + '</b> &nbsp;|&nbsp; ' +
+  'Состав: <b>' + (DATA.rosterCount || '—') + '</b><br>' +
   'Обновлено: ' + esc(DATA.generatedAt);
-
-if (DATA.covDays < 25) {
-  $('warn').innerHTML = '<div class="warn">История покрывает ' + DATA.covDays + ' дн. из 30 возможных.</div>';
-}
 
 if (DATA.slackers.length) {
   const names = DATA.slackers.map(x => esc(x.user) + ' (' + x.cur + ')').join(', ');
@@ -71,9 +68,20 @@ const sel = $('wsel');
 const optAll = document.createElement('option');
 optAll.value = '__all__'; optAll.textContent = 'Все недели (сводка)';
 sel.appendChild(optAll);
+
+const grpW = document.createElement('optgroup'); grpW.label = 'Недели';
 DATA.weeks.forEach(w => {
-  const o = document.createElement('option'); o.value = w.key; o.textContent = w.label; sel.appendChild(o);
+  const o = document.createElement('option'); o.value = w.key; o.textContent = w.label; grpW.appendChild(o);
 });
+sel.appendChild(grpW);
+
+const grpM = document.createElement('optgroup'); grpM.label = 'Месяцы';
+DATA.months.forEach(m => {
+  const sum = DATA.rows.reduce((a, r) => a + ((r.months && r.months[m.key]) || 0), 0);
+  const o = document.createElement('option'); o.value = 'm:' + m.key; o.textContent = m.label + ' (' + sum + ' очк.)'; grpM.appendChild(o);
+});
+sel.appendChild(grpM);
+
 sel.value = '__all__';
 
 let showLeft = false;
@@ -89,12 +97,16 @@ function visibleRows() {
   return DATA.rows.filter(r => showLeft ? true : !r.left);
 }
 
-function render(){ sel.value === '__all__' ? renderAll() : renderWeek(sel.value); }
+function render(){
+  if (sel.value === '__all__') renderAll();
+  else if (sel.value.startsWith('m:')) renderMonth(sel.value.slice(2));
+  else renderWeek(sel.value);
+}
 
 function renderAll(){
   const showW = DATA.showWeeks.map(k => DATA.weeks.find(w => w.key === k)).filter(Boolean);
   const rows = visibleRows();
-  let h = '<table><tr><th>#</th><th class="l">Игрок</th><th>Месяц</th><th>Тек. нед.</th>';
+  let h = '<table><tr><th>#</th><th class="l">Игрок</th><th>30 дн.</th><th>Тек. нед.</th>';
   showW.forEach(w => { h += '<th>' + esc(w.short) + '</th>'; });
   h += '<th>Всего</th></tr>';
 
@@ -129,6 +141,23 @@ function renderWeek(key){
   const total = rows.reduce((s, x) => s + x.pts, 0);
   let h = '<div class="meta" style="margin-bottom:8px">Неделя: <b>' + esc(w.label) + '</b> | Всего: <b>' + total + '</b> очк.</div>';
   if (!rows.length) h += '<div class="warn">За эту неделю покупок очков не было.</div>';
+  else {
+    h += '<table><tr><th>#</th><th class="l">Игрок</th><th>Очков</th></tr>';
+    rows.forEach((x, i) => {
+      h += '<tr' + (x.left ? ' class="leftrow"' : '') + '><td class="dim">' + (i+1) + '</td><td class="l">' + esc(x.user) + (x.left ? ' <span class="tag">(вышел)</span>' : '') + '</td><td class="num">' + x.pts + '</td></tr>';
+    });
+    h += '<tr class="total"><td colspan="2" class="l">ИТОГО</td><td>' + total + '</td></tr></table>';
+  }
+  $('tbl').innerHTML = h;
+}
+
+function renderMonth(mk){
+  const m = DATA.months.find(x => x.key === mk);
+  const rows = visibleRows().map(r => ({ user: r.user, pts: (r.months && r.months[mk]) || 0, left: r.left }))
+    .filter(x => x.pts > 0).sort((a, b) => b.pts - a.pts);
+  const total = rows.reduce((s, x) => s + x.pts, 0);
+  let h = '<div class="meta" style="margin-bottom:8px">Месяц: <b>' + esc(m.label) + '</b> | Всего: <b>' + total + '</b> очк.</div>';
+  if (!rows.length) h += '<div class="warn">За этот месяц покупок очков не было.</div>';
   else {
     h += '<table><tr><th>#</th><th class="l">Игрок</th><th>Очков</th></tr>';
     rows.forEach((x, i) => {
