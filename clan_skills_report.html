@@ -13,7 +13,7 @@
   .bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
   select{background:#2e2014;color:#f2e3c6;border:1px solid #4a3520;border-radius:8px;padding:8px 10px;font-size:14px;flex:1;min-width:200px}
   .wrap{overflow-x:auto;border-radius:10px}
-  table{width:100%;border-collapse:collapse;min-width:520px;background:#1b140e}
+  table{width:100%;border-collapse:collapse;min-width:560px;background:#1b140e}
   th{background:#4a3520;color:#f5d78e;padding:8px 6px;font-size:12px;white-space:nowrap;text-align:center}
   th.l{text-align:left}
   td{padding:7px 6px;border-bottom:1px solid #3a2a1a;text-align:center}
@@ -21,69 +21,63 @@
   tr:nth-child(even) td{background:#20170f}
   td.num{color:#f5d78e;font-weight:bold}
   td.dim{color:#5a4a38}
+  td.ok{color:#7ee081;font-weight:bold}
+  td.bad{color:#e07a5f;font-weight:bold}
   tr.total td{background:#2e2014;color:#f5d78e;font-weight:bold}
   .foot{margin-top:14px;color:#7a6547;font-size:11px;text-align:center}
-  .warn{background:#3a2a1a;border-left:3px solid #e0a943;color:#f5d78e;padding:8px 10px;border-radius:6px;margin-bottom:12px;font-size:12px}
+  .warn{background:#3a2a1a;border-left:3px solid #e0a943;color:#f5d78e;padding:8px 10px;border-radius:6px;margin-bottom:12px;font-size:12px;line-height:1.5}
 </style>
 </head>
 <body>
   <h1>Очки Навыков Клана</h1>
   <div class="meta" id="meta"></div>
   <div id="warn"></div>
-  <div class="bar">
-    <select id="wsel"></select>
-  </div>
+  <div id="slack"></div>
+  <div class="bar"><select id="wsel"></select></div>
   <div class="wrap" id="tbl"></div>
   <div class="foot">HamsterKing • недели с Пн 18:00 • только очки навыков</div>
-
 <script>
-const DATA = {"generatedAt":"16.12 15:16","coverStr":"08.12 – 16.12 (9 дн.)","covDays":9,"totM30":3132,"totAll":3132,"curW":"2026-12-14","weeks":[{"key":"2026-12-14","label":"14.12 18:00–21.12 18:00","short":"14.12–21.12"},{"key":"2026-12-07","label":"07.12 18:00–14.12 18:00","short":"07.12–14.12"}],"showWeeks":["2026-12-14","2026-12-07"],"rows":[{"user":"𝔽_𝔼_𝕃_𝕀_𝕏","m30":195,"total":195,"weeks":{"2026-12-14":120,"2026-12-07":75}},{"user":"AlexFil","m30":185,"total":185,"weeks":{"2026-12-14":120,"2026-12-07":65}},{"user":"𝕃𝕆ℝ𝔻_𝕆𝔽𝔽","m30":183,"total":183,"weeks":{"2026-12-14":183}},{"user":"CLEON I","m30":180,"total":180,"weeks":{"2026-12-14":120,"2026-12-07":60}},{"user":"𝕄𝕣.𝔹𝕌ℝ𝕁𝕌𝕐","m30":176,"total":176,"weeks":{"2026-12-14":122,"2026-12-07":54}},{"user":"SENYA","m30":150,"total":150,"weeks":{"2026-12-14":120,"2026-12-07":30}},{"user":"ℝ𝕒𝕫𝕖","m30":135,"total":135,"weeks":{"2026-12-14":60,"2026-12-07":75}},{"user":"Gera","m30":120,"total":120,"weeks":{"2026-12-14":60,"2026-12-07":60}},{"user":"TVK","m30":120,"total":120,"weeks":{"2026-12-14":60,"2026-12-07":60}},{"user":"Князь А.Невский","m30":107,"total":107,"weeks":{"2026-12-14":60,"2026-12-07":47}},{"user":"Mr.Dobrota","m30":106,"total":106,"weeks":{"2026-12-07":106}},{"user":"𝕄𝔸𝕏_𝕎𝕆𝕃𝔽","m30":95,"total":95,"weeks":{"2026-12-14":95}},{"user":"Pedro_Cake","m30":90,"total":90,"weeks":{"2026-12-14":75,"2026-12-07":15}},{"user":"𝕍𝕃𝔸𝔻𝕐𝕂𝔸","m30":84,"total":84,"weeks":{"2026-12-14":63,"2026-12-07":21}},{"user":"𝕃_𝕀_𝕆_ℕ","m30":80,"total":80,"weeks":{"2026-12-14":80}},{"user":"MonStaR","m30":80,"total":80,"weeks":{"2026-12-14":80}},{"user":"Arkan1983","m30":74,"total":74,"weeks":{"2026-12-14":60,"2026-12-07":14}},{"user":"Глеб","m30":70,"total":70,"weeks":{"2026-12-14":55,"2026-12-07":15}},{"user":"cheh_chelios","m30":68,"total":68,"weeks":{"2026-12-14":60,"2026-12-07":8}},{"user":"Mikhail III","m30":64,"total":64,"weeks":{"2026-12-14":57,"2026-12-07":7}},{"user":"Dragon Jah","m30":61,"total":61,"weeks":{"2026-12-14":46,"2026-12-07":15}},{"user":"ПЁТР l","m30":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"Принц","m30":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"DmiSanTri","m30":60,"total":60,"weeks":{"2026-12-14":30,"2026-12-07":30}},{"user":"drgrom","m30":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"Kho®🅰〽u💲","m30":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"MirLokGin","m30":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"umax","m30":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"Viktori","m30":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"冎丩从丹尸丩⻓","m30":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"太空","m30":60,"total":60,"weeks":{"2026-12-14":45,"2026-12-07":15}},{"user":"ЦАРЬ","m30":49,"total":49,"weeks":{"2026-12-14":47,"2026-12-07":2}},{"user":"Дейенерис","m30":30,"total":30,"weeks":{"2026-12-14":30}},{"user":"Миссандея","m30":30,"total":30,"weeks":{"2026-12-14":30}}]};
+const DATA = {"generatedAt":"16.12 16:16","coverStr":"08.12 – 16.12 (9 дн.)","covDays":9,"totM30":3133,"totAll":3133,"totCur":2359,"norm":60,"curW":"2026-12-14","weeks":[{"key":"2026-12-14","label":"14.12 18:00–21.12 18:00","short":"14.12–21.12"},{"key":"2026-12-07","label":"07.12 18:00–14.12 18:00","short":"07.12–14.12"}],"showWeeks":["2026-12-14","2026-12-07"],"slackers":[{"user":"Mr.Dobrota","cur":0},{"user":"xJoLiNx","cur":0},{"user":"DmiSanTri","cur":30},{"user":"Дейенерис","cur":30},{"user":"Миссандея","cur":30},{"user":"太空","cur":45},{"user":"Dragon Jah","cur":46},{"user":"ЦАРЬ","cur":47},{"user":"Глеб","cur":55},{"user":"Mikhail III","cur":57}],"rows":[{"user":"𝔽_𝔼_𝕃_𝕀_𝕏","m30":195,"cur":120,"total":195,"weeks":{"2026-12-14":120,"2026-12-07":75}},{"user":"AlexFil","m30":185,"cur":120,"total":185,"weeks":{"2026-12-14":120,"2026-12-07":65}},{"user":"𝕃𝕆ℝ𝔻_𝕆𝔽𝔽","m30":183,"cur":183,"total":183,"weeks":{"2026-12-14":183}},{"user":"CLEON I","m30":180,"cur":120,"total":180,"weeks":{"2026-12-14":120,"2026-12-07":60}},{"user":"𝕄𝕣.𝔹𝕌ℝ𝕁𝕌𝕐","m30":177,"cur":123,"total":177,"weeks":{"2026-12-14":123,"2026-12-07":54}},{"user":"SENYA","m30":150,"cur":120,"total":150,"weeks":{"2026-12-14":120,"2026-12-07":30}},{"user":"ℝ𝕒𝕫𝕖","m30":135,"cur":60,"total":135,"weeks":{"2026-12-14":60,"2026-12-07":75}},{"user":"Gera","m30":120,"cur":60,"total":120,"weeks":{"2026-12-14":60,"2026-12-07":60}},{"user":"TVK","m30":120,"cur":60,"total":120,"weeks":{"2026-12-14":60,"2026-12-07":60}},{"user":"Князь А.Невский","m30":107,"cur":60,"total":107,"weeks":{"2026-12-14":60,"2026-12-07":47}},{"user":"Mr.Dobrota","m30":106,"cur":0,"total":106,"weeks":{"2026-12-07":106}},{"user":"𝕄𝔸𝕏_𝕎𝕆𝕃𝔽","m30":95,"cur":95,"total":95,"weeks":{"2026-12-14":95}},{"user":"Pedro_Cake","m30":90,"cur":75,"total":90,"weeks":{"2026-12-14":75,"2026-12-07":15}},{"user":"𝕍𝕃𝔸𝔻𝕐𝕂𝔸","m30":84,"cur":63,"total":84,"weeks":{"2026-12-14":63,"2026-12-07":21}},{"user":"𝕃_𝕀_𝕆_ℕ","m30":80,"cur":80,"total":80,"weeks":{"2026-12-14":80}},{"user":"MonStaR","m30":80,"cur":80,"total":80,"weeks":{"2026-12-14":80}},{"user":"Arkan1983","m30":74,"cur":60,"total":74,"weeks":{"2026-12-14":60,"2026-12-07":14}},{"user":"Глеб","m30":70,"cur":55,"total":70,"weeks":{"2026-12-14":55,"2026-12-07":15}},{"user":"cheh_chelios","m30":68,"cur":60,"total":68,"weeks":{"2026-12-14":60,"2026-12-07":8}},{"user":"Mikhail III","m30":64,"cur":57,"total":64,"weeks":{"2026-12-14":57,"2026-12-07":7}},{"user":"Dragon Jah","m30":61,"cur":46,"total":61,"weeks":{"2026-12-14":46,"2026-12-07":15}},{"user":"ПЁТР l","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"Принц","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"DmiSanTri","m30":60,"cur":30,"total":60,"weeks":{"2026-12-14":30,"2026-12-07":30}},{"user":"drgrom","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"Khou","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"MirLokGin","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"umax","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"Viktori","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"冎丩从丹尸丩⻓","m30":60,"cur":60,"total":60,"weeks":{"2026-12-14":60}},{"user":"太空","m30":60,"cur":45,"total":60,"weeks":{"2026-12-14":45,"2026-12-07":15}},{"user":"ЦАРЬ","m30":49,"cur":47,"total":49,"weeks":{"2026-12-14":47,"2026-12-07":2}},{"user":"Дейенерис","m30":30,"cur":30,"total":30,"weeks":{"2026-12-14":30}},{"user":"Миссандея","m30":30,"cur":30,"total":30,"weeks":{"2026-12-14":30}},{"user":"xJoLiNx","m30":0,"cur":0,"total":0,"weeks":{}}]};
 const $ = id => document.getElementById(id);
-
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 
 $('meta').innerHTML =
   'Покрытие: <b>' + esc(DATA.coverStr) + '</b> &nbsp;|&nbsp; ' +
   'Месяц (30 дн): <b>' + DATA.totM30 + '</b> &nbsp;|&nbsp; ' +
   'Всего: <b>' + DATA.totAll + '</b><br>' +
+  'Тек. неделя: <b>' + DATA.totCur + '</b> (норма <b>' + DATA.norm + '</b>) &nbsp;|&nbsp; ' +
   'Обновлено: ' + esc(DATA.generatedAt);
 
 if (DATA.covDays < 25) {
   $('warn').innerHTML = '<div class="warn">История покрывает ' + DATA.covDays + ' дн. из 30 возможных.</div>';
 }
 
-// Заполняем селектор недель
+if (DATA.slackers.length) {
+  const names = DATA.slackers.map(x => esc(x.user) + ' (' + x.cur + ')').join(', ');
+  $('slack').innerHTML = '<div class="warn">⚠ Ниже нормы (' + DATA.norm + ') на текущей неделе: ' + DATA.slackers.length + ' чел.<br>' + names + '</div>';
+}
+
 const sel = $('wsel');
 const optAll = document.createElement('option');
-optAll.value = '__all__';
-optAll.textContent = 'Все недели (сводка)';
+optAll.value = '__all__'; optAll.textContent = 'Все недели (сводка)';
 sel.appendChild(optAll);
-
 DATA.weeks.forEach(w => {
-  const o = document.createElement('option');
-  o.value = w.key;
-  o.textContent = w.label;
-  sel.appendChild(o);
+  const o = document.createElement('option'); o.value = w.key; o.textContent = w.label; sel.appendChild(o);
 });
 sel.value = '__all__';
 
-function render(){
-  const val = sel.value;
-  if (val === '__all__') {
-    renderAll();
-  } else {
-    renderWeek(val);
-  }
-}
+function render(){ sel.value === '__all__' ? renderAll() : renderWeek(sel.value); }
 
 function renderAll(){
   const showW = DATA.showWeeks.map(k => DATA.weeks.find(w => w.key === k)).filter(Boolean);
-  let h = '<table><tr><th>#</th><th class="l">Игрок</th><th>Месяц</th>';
+  let h = '<table><tr><th>#</th><th class="l">Игрок</th><th>Месяц</th><th>Тек. нед.</th>';
   showW.forEach(w => { h += '<th>' + esc(w.short) + '</th>'; });
   h += '<th>Всего</th></tr>';
 
   DATA.rows.forEach((r, i) => {
+    const ok = r.cur >= DATA.norm;
     h += '<tr><td class="dim">' + (i+1) + '</td><td class="l">' + esc(r.user) + '</td><td class="num">' + r.m30 + '</td>';
+    h += '<td class="' + (ok ? 'ok' : 'bad') + '">' + r.cur + (ok ? ' ✅' : ' ❌') + '</td>';
     showW.forEach(w => {
       const v = r.weeks[w.key] || 0;
       h += '<td class="' + (v ? '' : 'dim') + '">' + (v || '') + '</td>';
@@ -91,15 +85,14 @@ function renderAll(){
     h += '<td class="num">' + r.total + '</td></tr>';
   });
 
-  let tot30 = 0, totA = 0;
-  const totW = {};
-  showW.forEach(w => totW[w.key] = 0);
+  let tot30 = 0, totA = 0, totC = 0;
+  const totW = {}; showW.forEach(w => totW[w.key] = 0);
   DATA.rows.forEach(r => {
-    tot30 += r.m30; totA += r.total;
+    tot30 += r.m30; totA += r.total; totC += r.cur;
     showW.forEach(w => { totW[w.key] += (r.weeks[w.key] || 0); });
   });
 
-  h += '<tr class="total"><td colspan="2" class="l">ИТОГО</td><td>' + tot30 + '</td>';
+  h += '<tr class="total"><td colspan="2" class="l">ИТОГО</td><td>' + tot30 + '</td><td>' + totC + '</td>';
   showW.forEach(w => { h += '<td>' + totW[w.key] + '</td>'; });
   h += '<td>' + totA + '</td></tr></table>';
   $('tbl').innerHTML = h;
@@ -107,16 +100,11 @@ function renderAll(){
 
 function renderWeek(key){
   const w = DATA.weeks.find(x => x.key === key);
-  const rows = DATA.rows
-    .map(r => ({ user: r.user, pts: r.weeks[key] || 0 }))
-    .filter(x => x.pts > 0)
-    .sort((a, b) => b.pts - a.pts);
+  const rows = DATA.rows.map(r => ({ user: r.user, pts: r.weeks[key] || 0 })).filter(x => x.pts > 0).sort((a, b) => b.pts - a.pts);
   const total = rows.reduce((s, x) => s + x.pts, 0);
-
   let h = '<div class="meta" style="margin-bottom:8px">Неделя: <b>' + esc(w.label) + '</b> | Всего: <b>' + total + '</b> очк.</div>';
-  if (!rows.length) {
-    h += '<div class="warn">За эту неделю покупок очков не было.</div>';
-  } else {
+  if (!rows.length) h += '<div class="warn">За эту неделю покупок очков не было.</div>';
+  else {
     h += '<table><tr><th>#</th><th class="l">Игрок</th><th>Очков</th></tr>';
     rows.forEach((x, i) => {
       h += '<tr><td class="dim">' + (i+1) + '</td><td class="l">' + esc(x.user) + '</td><td class="num">' + x.pts + '</td></tr>';
@@ -125,9 +113,7 @@ function renderWeek(key){
   }
   $('tbl').innerHTML = h;
 }
-
-sel.onchange = render;
-render();
+sel.onchange = render; render();
 </script>
 </body>
 </html>
