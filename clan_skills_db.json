@@ -3521,6 +3521,20 @@
    "user": "𝕃𝕆ℝ𝔻_𝕆𝔽𝔽",
    "qty": 1,
    "count": 3
+  },
+  "30.12 23:43|𝔽_𝔼_𝕃_𝕀_𝕏|1": {
+   "ds": "30.12",
+   "ts": "23:43",
+   "user": "𝔽_𝔼_𝕃_𝕀_𝕏",
+   "qty": 1,
+   "count": 1
+  },
+  "30.12 23:42|𝔽_𝔼_𝕃_𝕀_𝕏|1": {
+   "ds": "30.12",
+   "ts": "23:42",
+   "user": "𝔽_𝔼_𝕃_𝕀_𝕏",
+   "qty": 1,
+   "count": 9
   }
  },
  "roster": [
@@ -3706,12 +3720,14 @@
   }
  ],
  "aliases": {},
- "runs": 6,
- "lastTopTs": 1798649580000,
+ "runs": 7,
+ "lastTopTs": 1798652580000,
  "backfillDone": true,
  "historyEndReached": false,
  "norm": 60,
  "showLeft": false,
+ "autoPub": true,
+ "lastPubTs": 0,
  "startTs": 1798605120000,
  "impCountMeta": 329,
  "leftMeta": 2
