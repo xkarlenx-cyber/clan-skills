@@ -3535,6 +3535,13 @@
    "user": "𝔽_𝔼_𝕃_𝕀_𝕏",
    "qty": 1,
    "count": 9
+  },
+  "31.12 00:21|𝕊ℝ_𝕂𝔸ℝ𝕃_𝕀𝕀|1": {
+   "ds": "31.12",
+   "ts": "00:21",
+   "user": "𝕊ℝ_𝕂𝔸ℝ𝕃_𝕀𝕀",
+   "qty": 1,
+   "count": 15
   }
  },
  "roster": [
@@ -3720,14 +3727,14 @@
   }
  ],
  "aliases": {},
- "runs": 7,
- "lastTopTs": 1798652580000,
+ "runs": 8,
+ "lastTopTs": 1798656060000,
  "backfillDone": true,
  "historyEndReached": false,
  "norm": 60,
  "showLeft": false,
  "autoPub": true,
- "lastPubTs": 0,
+ "lastPubTs": 1798652815939,
  "startTs": 1798605120000,
  "impCountMeta": 329,
  "leftMeta": 2
