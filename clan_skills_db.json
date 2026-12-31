@@ -3556,6 +3556,13 @@
    "user": "drgrom",
    "qty": 15,
    "count": 3
+  },
+  "31.12 12:17|MonStaR|1": {
+   "ds": "31.12",
+   "ts": "12:17",
+   "user": "MonStaR",
+   "qty": 1,
+   "count": 10
   }
  },
  "roster": [
@@ -3741,14 +3748,14 @@
   }
  ],
  "aliases": {},
- "runs": 10,
- "lastTopTs": 1798692120000,
+ "runs": 11,
+ "lastTopTs": 1798698360000,
  "backfillDone": true,
  "historyEndReached": false,
  "norm": 60,
  "showLeft": false,
  "autoPub": true,
- "lastPubTs": 1798657859246,
+ "lastPubTs": 1798693723338,
  "startTs": 1798605120000,
  "impCountMeta": 329,
  "leftMeta": 2
