@@ -3563,6 +3563,13 @@
    "user": "MonStaR",
    "qty": 1,
    "count": 10
+  },
+  "31.12 19:38|SENYA|5": {
+   "ds": "31.12",
+   "ts": "19:38",
+   "user": "SENYA",
+   "qty": 5,
+   "count": 1
   }
  },
  "roster": [
@@ -3748,14 +3755,14 @@
   }
  ],
  "aliases": {},
- "runs": 12,
- "lastTopTs": 1798723320000,
+ "runs": 13,
+ "lastTopTs": 1798734600000,
  "backfillDone": true,
  "historyEndReached": false,
  "norm": 60,
  "showLeft": false,
  "autoPub": true,
- "lastPubTs": 1798698520383,
+ "lastPubTs": 1798723601353,
  "startTs": 1798605120000,
  "impCountMeta": 329,
  "leftMeta": 2
