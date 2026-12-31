@@ -3542,6 +3542,20 @@
    "user": "𝕊ℝ_𝕂𝔸ℝ𝕃_𝕀𝕀",
    "qty": 1,
    "count": 15
+  },
+  "31.12 03:10|SENYA|5": {
+   "ds": "31.12",
+   "ts": "03:10",
+   "user": "SENYA",
+   "qty": 5,
+   "count": 2
+  },
+  "31.12 02:50|drgrom|15": {
+   "ds": "31.12",
+   "ts": "02:50",
+   "user": "drgrom",
+   "qty": 15,
+   "count": 3
   }
  },
  "roster": [
@@ -3727,14 +3741,14 @@
   }
  ],
  "aliases": {},
- "runs": 9,
- "lastTopTs": 1798657800000,
+ "runs": 10,
+ "lastTopTs": 1798692120000,
  "backfillDone": true,
  "historyEndReached": false,
  "norm": 60,
  "showLeft": false,
  "autoPub": true,
- "lastPubTs": 1798656237161,
+ "lastPubTs": 1798657859246,
  "startTs": 1798605120000,
  "impCountMeta": 329,
  "leftMeta": 2
