@@ -3619,6 +3619,27 @@
    "user": "V",
    "qty": 1,
    "count": 4
+  },
+  "01.01 20:30|V|1": {
+   "ds": "01.01",
+   "ts": "20:30",
+   "user": "V",
+   "qty": 1,
+   "count": 18
+  },
+  "01.01 19:32|V|1": {
+   "ds": "01.01",
+   "ts": "19:32",
+   "user": "V",
+   "qty": 1,
+   "count": 6
+  },
+  "01.01 23:32|Dragon Jah|5": {
+   "ds": "01.01",
+   "ts": "23:32",
+   "user": "Dragon Jah",
+   "qty": 5,
+   "count": 2
   }
  },
  "roster": [
@@ -3804,14 +3825,14 @@
   }
  ],
  "aliases": {},
- "runs": 21,
- "lastTopTs": 1798808640000,
+ "runs": 28,
+ "lastTopTs": 1798831440000,
  "backfillDone": true,
  "historyEndReached": false,
  "norm": 60,
  "showLeft": false,
  "autoPub": true,
- "lastPubTs": 1798809060818,
+ "lastPubTs": 1798835078038,
  "startTs": 1798605120000,
  "impCountMeta": 329,
  "leftMeta": 2
