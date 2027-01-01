@@ -3570,6 +3570,13 @@
    "user": "SENYA",
    "qty": 5,
    "count": 1
+  },
+  "01.01 14:44|drgrom|1": {
+   "ds": "01.01",
+   "ts": "14:44",
+   "user": "drgrom",
+   "qty": 1,
+   "count": 10
   }
  },
  "roster": [
@@ -3755,14 +3762,14 @@
   }
  ],
  "aliases": {},
- "runs": 16,
- "lastTopTs": 1798777620000,
+ "runs": 17,
+ "lastTopTs": 1798796700000,
  "backfillDone": true,
  "historyEndReached": false,
  "norm": 60,
  "showLeft": false,
  "autoPub": true,
- "lastPubTs": 1798745200891,
+ "lastPubTs": 1798784729541,
  "startTs": 1798605120000,
  "impCountMeta": 329,
  "leftMeta": 2
