@@ -3640,6 +3640,27 @@
    "user": "Dragon Jah",
    "qty": 5,
    "count": 2
+  },
+  "02.01 12:22|ПЁТР l|15": {
+   "ds": "02.01",
+   "ts": "12:22",
+   "user": "ПЁТР l",
+   "qty": 15,
+   "count": 3
+  },
+  "02.01 08:55|TVK|15": {
+   "ds": "02.01",
+   "ts": "08:55",
+   "user": "TVK",
+   "qty": 15,
+   "count": 1
+  },
+  "02.01 07:21|Dragon Jah|15": {
+   "ds": "02.01",
+   "ts": "07:21",
+   "user": "Dragon Jah",
+   "qty": 15,
+   "count": 1
   }
  },
  "roster": [
@@ -3825,14 +3846,14 @@
   }
  ],
  "aliases": {},
- "runs": 32,
- "lastTopTs": 1798840080000,
+ "runs": 33,
+ "lastTopTs": 1798870980000,
  "backfillDone": true,
  "historyEndReached": false,
  "norm": 60,
  "showLeft": false,
  "autoPub": true,
- "lastPubTs": 1798836306928,
+ "lastPubTs": 1798841974466,
  "startTs": 1798605120000,
  "impCountMeta": 329,
  "leftMeta": 2
