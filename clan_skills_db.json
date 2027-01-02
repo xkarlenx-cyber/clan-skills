@@ -3668,6 +3668,20 @@
    "user": "𝕊ℝ_𝕂𝔸ℝ𝕃_𝕀𝕀",
    "qty": 1,
    "count": 8
+  },
+  "02.01 14:36|MonStaR|1": {
+   "ds": "02.01",
+   "ts": "14:36",
+   "user": "MonStaR",
+   "qty": 1,
+   "count": 8
+  },
+  "02.01 14:35|MonStaR|1": {
+   "ds": "02.01",
+   "ts": "14:35",
+   "user": "MonStaR",
+   "qty": 1,
+   "count": 2
   }
  },
  "roster": [
@@ -3853,14 +3867,14 @@
   }
  ],
  "aliases": {},
- "runs": 34,
- "lastTopTs": 1798872900000,
+ "runs": 35,
+ "lastTopTs": 1798878960000,
  "backfillDone": true,
  "historyEndReached": false,
  "norm": 60,
  "showLeft": false,
  "autoPub": true,
- "lastPubTs": 1798871333659,
+ "lastPubTs": 1798872995228,
  "startTs": 1798605120000,
  "impCountMeta": 329,
  "leftMeta": 2
